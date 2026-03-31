@@ -24,6 +24,6 @@ WebUI.openBrowser('')
 'navigate to url - after restart macos'
 WebUI.navigateToUrl('https://katalon.com')
 
-'click a ui object'
+'click a ui object - after relogin'
 WebUI.click(findTestObject('Page_Katalon AI-augmented Test Automation Platform/button_onetrust-accept-btn-handler'))
 
