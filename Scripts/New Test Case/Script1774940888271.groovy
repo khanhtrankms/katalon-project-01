@@ -18,7 +18,7 @@ import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
 
-'open browser'
+'open browser - edit - 02'
 WebUI.openBrowser('')
 
 'navigate to url'
