@@ -21,7 +21,7 @@ import org.openqa.selenium.Keys as Keys
 'open browser - edit - 02'
 WebUI.openBrowser('')
 
-'navigate to url'
+'navigate to url - after restart macos'
 WebUI.navigateToUrl('https://katalon.com')
 
 'click a ui object'
