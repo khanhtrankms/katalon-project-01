@@ -17,9 +17,13 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
+
+'open browser'
 WebUI.openBrowser('')
 
+'navigate to url'
 WebUI.navigateToUrl('https://katalon.com')
 
+'click a ui object'
 WebUI.click(findTestObject('Page_Katalon AI-augmented Test Automation Platform/button_onetrust-accept-btn-handler'))
 
